@@ -3,7 +3,7 @@
 AQUI EU FIZ UM DASHBORD DE VENDAS
   projeto de analise de vendas desenvolvido no POWER BI desktop onde peguei a base de dados no (kagle) o nome da base e **bike store**
 
-  ![dashbord bike store](<img width="958" height="515" alt="Captura de tela 2026-12-10 131611" src="https://github.com/user-attachments/assets/565e3633-c9fe-49dd-b6d7-507e81eff6e0" />
+ ![](<img width="958" height="515" alt="foto" src="https://github.com/user-attachments/assets/149c2dc6-4b99-4d81-8a50-59f4daba9ecf" />
 )
 
   minhas principais analise e atividades
