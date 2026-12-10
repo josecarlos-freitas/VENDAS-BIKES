@@ -3,8 +3,8 @@
 AQUI EU FIZ UM DASHBORD DE VENDAS
   projeto de analise de vendas desenvolvido no POWER BI desktop onde peguei a base de dados no (kagle) o nome da base e **bike store**
 
- ![](<img width="958" height="515" alt="foto" src="https://github.com/user-attachments/assets/149c2dc6-4b99-4d81-8a50-59f4daba9ecf" />
-)
+ 
+ <img width="958" height="515" alt="foto" src="https://github.com/user-attachments/assets/149c2dc6-4b99-4d81-8a50-59f4daba9ecf" />
 
   minhas principais analise e atividades
   # faturamento e variação: acompahamento do total de vendas e indicadores de percentuais
