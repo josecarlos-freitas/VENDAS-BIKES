@@ -15,4 +15,4 @@ AQUI EU FIZ UM DASHBORD DE VENDAS
   # power bi desktop : onde criei medidas utilizei a a linguagem DAX  criei alguns paranmetros e a visualização do conteudo
   # dataset : bike store (kaggle)
   # exel : para monitoramento de planilhas
-captura%20de%20tela%2026-12-10%20131611.png
+
